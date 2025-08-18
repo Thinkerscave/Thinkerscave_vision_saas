@@ -6,3 +6,4 @@ insightface
 numpy
 pandas
 pillow
+onnxruntime

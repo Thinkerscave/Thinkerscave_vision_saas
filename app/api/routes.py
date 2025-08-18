@@ -22,7 +22,7 @@ for name in known_faces:
         known_faces[name] = vec / norm
 
 # Initialize InsightFace model once
-app = FaceAnalysis(name="buffalo_l", providers=["CPUExecutionProvider"])
+app = FaceAnalysis(name="buffalo_s", providers=["CPUExecutionProvider"])
 app.prepare(ctx_id=0, det_size=(640, 640))
 
 # Track logged names for deduplication in this session
